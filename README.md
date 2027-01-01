@@ -146,6 +146,8 @@ Made by CelestialSayuki ( Not me )
 (MY tools is H111 Broswer And H111 Patcher)
 
 ## Warning
-This is experimental and NOT tested on a real device yet. Flashing a modified IPSW can brick your iPad permanently
+This is experimental and NOT tested on a real device yet. 
+
+Flashing a modified IPSW can brick your iPad permanently
 
 Do not try this unless you understand the risk 
