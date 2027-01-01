@@ -118,9 +118,12 @@ In Progress - Working on iPadOS 15.8.8 Port
 ## Creator & Contributors
 Hassan Mougib - 13 Years Old Developer And Creator
 
+Yiğit Ocak - Contributor
+
 Meta AI - AI Assistant
 
 Claude - AI Assistant
+
 
 ## Support This Project
 If you find this project helpful and want to support ongoing development, you can send a contribution via InstaPay:
@@ -128,6 +131,7 @@ If you find this project helpful and want to support ongoing development, you ca
 InstaPay Mobile Number: +20 1116647488
 
 Thank you for your support
+
 
 ## temporary method
 
